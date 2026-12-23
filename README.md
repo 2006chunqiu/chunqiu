@@ -1,89 +1,52 @@
-# 春秋 · Chunqiu
+# 春秋 · 一季一会
 
-以「春 / 秋」两种形态呈现的个人作品集。春是生长，秋是沉淀；封面下滑，春以流水入，秋以落叶入。
+[翻开作品集](https://2006chunqiu.github.io/chunqiu/)　·　[七件作品](https://2006chunqiu.github.io/chunqiu/?proj=1)　·　[秋日沉淀](https://2006chunqiu.github.io/chunqiu/?season=autumn)　·　[联系我](https://2006chunqiu.github.io/chunqiu/?tab=au-contact)
 
-**在线访问：** <https://2006chunqiu.github.io/chunqiu/>
+我是春秋，在设计与代码之间，边学边做。沿着同一座桥，看春花开，也看秋叶落。
 
-![春 · 封面](preview/hero-spring.jpg)
+[![春日生长，点击进入作品集](preview/hero-spring.jpg)](https://2006chunqiu.github.io/chunqiu/)
 
-## 它是什么
+## 两卷山水
 
-一个不滚长页的个人站点：封面只有春与秋两个入口，进入后每个季节是一屏，内容在标签之间切换。七个作品、学习经历、成绩与能力都收在这一屏里。
+**春日生长**　从 [关于我](https://2006chunqiu.github.io/chunqiu/?view=spring) 读起，看看我的学习足迹、屏幕之外的爱好和七件作品。
 
-## 页面结构
+**秋日沉淀**　从 [学年成绩](https://2006chunqiu.github.io/chunqiu/?view=autumn) 出发，了解我的竞赛成果和开发流程，或写信给我。
 
-- **春 · 生长中的我**：关于 / 学习 / 爱好 / 作品
-- **秋 · 沉淀下来的我**：成绩 / 成果 / 能力 / 联系
+- 点左下角的春或秋换季。在封面向下滚动或上滑进入当前一卷。
+- 选择右下角的“春秋对照”，拖动分界线看同一处湖光山色。
+- 右上角可以开启环境音乐。回到封面，轻点湖面会响起琴音。
+- 左右方向键可以在封面换季，在内页切换栏目。进入作品区后可左右滑动、使用翻页按钮或打开作品目录。按 Esc 返回封面或关闭弹窗。
 
-## 交互
+## 七件作品
 
-- 封面双季：春·花枝、秋·红枫，可点击或按 `←` / `→` 切换；下滑进入对应季节。
-- 季节过渡：春以流动的波纹上涌，秋以枫叶飘落。
-- 标签胶囊会滑动到当前项，内容按方向滑入；面板高度随标签内容自适应。
-- 学习经历是手风琴，点开一段、收起其他段。
-- 绩点进入时从 0 滚到 4.1。
-- 能力页的开发流程可逐步点选，下方说明随之变化。
-- 作品轮播支持左右按钮、圆点、方向键与 `?proj=3` 深链。
-- 联系页可一键复制邮箱。
-- 桌面端有指针光晕与底片视差；移动端自动降级。
-- 支持 `prefers-reduced-motion`，键盘可操作。
+| 作品 | 技术 | 访问 |
+| --- | --- | --- |
+| [01　个人作品集网站](https://2006chunqiu.github.io/chunqiu/?proj=1) | React · TypeScript · Tailwind | [打开作品集](https://2006chunqiu.github.io/vibe-tools/) |
+| [02　待办清单](https://2006chunqiu.github.io/chunqiu/?proj=2) | Zustand · date-fns · LocalStorage | [管理待办](https://2006chunqiu.github.io/vibe-tools/#/todo) |
+| [03　Markdown 笔记](https://2006chunqiu.github.io/chunqiu/?proj=3) | react-markdown · Prism · LocalStorage | [写笔记](https://2006chunqiu.github.io/vibe-tools/#/notes) |
+| [04　番茄钟](https://2006chunqiu.github.io/chunqiu/?proj=4) | Notification API · Web Audio · LocalStorage | [开始专注](https://2006chunqiu.github.io/vibe-tools/#/pomodoro) |
+| [05　天气查询](https://2006chunqiu.github.io/chunqiu/?proj=5) | Open-Meteo API · Geolocation · LocalStorage | [查天气](https://2006chunqiu.github.io/vibe-tools/#/weather) |
+| [06　智能通知系统](https://2006chunqiu.github.io/chunqiu/?proj=6) | Codex · AI 辅助开发 · Web | [打开系统](http://218.197.118.44:8848)（需登录） |
+| [07　重描 Repaint](https://2006chunqiu.github.io/chunqiu/?proj=7) | DeepSeek · 图像模型 · 浏览器端 | [打开重描](https://2006chunqiu.github.io/repaint/) |
 
-![春 · 作品](preview/spring-work-7.jpg)
+互动预览仅在当前页面运行。天气和通知使用示例数据，重描用两季插画演示对比效果。点击“打开项目”可访问完整应用。
 
-## 作品
+[![重描互动预览](preview/spring-work-7.jpg)](https://2006chunqiu.github.io/chunqiu/?proj=7)
 
-| # | 项目 | 技术 |
-|---|---|---|
-| 01 | 个人作品集网站 | React · TypeScript · Tailwind |
-| 02 | 待办清单 · 进阶版 | Zustand · date-fns · LocalStorage |
-| 03 | Markdown 笔记 | react-markdown · Prism · LocalStorage |
-| 04 | 番茄钟计时器 | Notification API · Web Audio · LocalStorage |
-| 05 | 天气查询应用 | Open-Meteo API · Geolocation · LocalStorage |
-| 06 | 智能通知系统 | Codex · AI 辅助开发 · Web |
-| 07 | 重描 Repaint | DeepSeek · 图像模型 · 浏览器端 |
+## 一处风景，两种季节
 
-> 「智能通知系统」部署在 `http://218.197.118.44:8848`，访问需要登录；其余作品链接指向各自线上地址。
+[![春秋对照](preview/compare.jpg)](https://2006chunqiu.github.io/chunqiu/)
 
-![秋 · 成绩](preview/autumn-view.jpg)
+[![秋日沉淀](preview/autumn-view.jpg)](https://2006chunqiu.github.io/chunqiu/?view=autumn)
 
-## 技术
+## 开发与部署
 
-- 单个 `index.html`，CSS 与 JavaScript 全部内联，无框架、无构建步骤。
-- 图片在 `assets/`，使用系统字体与行楷字体栈。
-- 响应式布局；移动端单屏标签，不产生整页滚动。
-- 部署在 GitHub Pages，`main` 分支根目录。
+使用原生 HTML、CSS 和 JavaScript，无构建步骤。GitHub Pages 从 `main` 分支根目录发布。预览可运行 `python -m http.server 8000`，随后访问 [localhost:8000](http://localhost:8000/)。
 
-## 本地预览
+- `index.html` 包含双季封面、八个栏目和七个互动预览。
+- `style.css` 负责排版、动效以及[竖屏布局](preview/hero-mobile.jpg)，支持系统的减少动态效果设置。
+- `portfolio.js` 维护路由、键盘与触屏操作、项目数据和互动预览。可使用 `?season=autumn`、`?view=spring`、`?tab=sp-learn` 或 `?proj=3` 直接访问。
+- `sound.js` 使用 Web Audio 在浏览器中合成声音，仅在用户开启后播放。
+- `assets/` 存放两季的横竖版插画、标志与网页字体。插画由 AI 辅助创作。标题使用 [Ma Shan Zheng](https://github.com/google/fonts/tree/main/ofl/mashanzheng) 字体子集，遵循 [SIL Open Font License 1.1](assets/OFL.txt)。
 
-```bash
-python -m http.server 8000
-```
-
-然后打开 <http://localhost:8000>。也可以直接用浏览器打开 `index.html`（`file://` 下剪贴板复制可能受限）。
-
-## 目录
-
-```text
-index.html
-assets/
-  spring-hero.jpg
-  autumn-hero.jpg
-  spring-page.jpg
-  autumn-page.jpg
-preview/
-  hero-spring.jpg
-  spring-work-7.jpg
-  autumn-view.jpg
-  hero-mobile.jpg
-README.md
-.nojekyll
-```
-
-## 说明
-
-- 作品数据来自早前的工具作品集与后续项目；封面按春页色系重绘，避免深色截图破坏整体色调。
-- 页面不收集访客数据，没有后端；「复制邮箱」只在本地剪贴板操作。
-
-## 联系
-
-3402990356@qq.com
+作品集无后端，不会上传预览中的输入内容。联系方式为 [3402990356@qq.com](mailto:3402990356@qq.com)。
